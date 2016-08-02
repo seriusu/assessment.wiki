@@ -28,4 +28,4 @@ Chrome でしか動作しません。
 3. 3番
 
 
-[ニコニコ動画](http://www.nicobideo.jp)
+[ニコニコ動画](http://www.nicovideo.jp/)
